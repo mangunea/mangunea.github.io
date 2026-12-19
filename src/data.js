@@ -135,8 +135,8 @@ export const projects = [
     featured: true,
     href: 'https://github.com/mangunea/ElementMarketApp.git',
     linkLabel: 'GitHub',
-    image: '',
-    imageAlt: '',
+    image: 'assets/projectpic/ElementMarketPlace.png',
+    imageAlt: 'ElementMarketPlace Landing page',
   },
   {
     category: 'Software & Data',
