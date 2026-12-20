@@ -75,8 +75,9 @@ export const projects = [
     featured: true,
     href: '',
     linkLabel: 'GitHub',
-    image: '',
-    imageAlt: '',
+    images: [ {src: 'assets/projectpic/', alt: ''},
+              {src: 'assets/projectpic/', alt: ''}
+            ],
   },
   {
     category: 'Cloud & DevOps',
@@ -87,8 +88,9 @@ export const projects = [
     featured: false,
     href: '',
     linkLabel: 'GitHub',
-    image: '',
-    imageAlt: '',
+    images: [ {src: 'assets/projectpic/', alt: ''},
+              {src: 'assets/projectpic/', alt: ''}
+            ],
   },
   {
     category: 'Cloud & DevOps',
@@ -99,8 +101,9 @@ export const projects = [
     featured: true,
     href: '',
     linkLabel: 'GitHub',
-    image: '',
-    imageAlt: '',
+    images: [ {src: 'assets/projectpic/', alt: ''},
+              {src: 'assets/projectpic/', alt: ''}
+            ],
   },
   {
     category: 'Cloud & DevOps',
@@ -111,8 +114,9 @@ export const projects = [
     featured: false,
     href: '',
     linkLabel: 'GitHub',
-    image: '',
-    imageAlt: '',
+    images: [ {src: 'assets/projectpic/', alt: ''},
+              {src: 'assets/projectpic/', alt: ''}
+            ],
   },
   {
     category: 'Cloud & DevOps',
@@ -123,8 +127,9 @@ export const projects = [
     featured: false,
     href: '',
     linkLabel: 'GitHub',
-    image: '',
-    imageAlt: '',
+    images: [ {src: 'assets/projectpic/', alt: ''},
+              {src: 'assets/projectpic/', alt: ''}
+            ],
   },
   {
     category: 'Software & Data',
@@ -135,8 +140,11 @@ export const projects = [
     featured: true,
     href: 'https://github.com/mangunea/ElementMarketApp.git',
     linkLabel: 'GitHub',
-    image: 'assets/projectpic/ElementMarketPlace.png',
-    imageAlt: 'ElementMarketPlace Landing page',
+    images: [ {src: 'assets/projectpic/ElementMarketPlaceLogin.png', alt: 'element marketplace login page'},
+              {src: 'assets/projectpic/ElementMarketPlace.png', alt: 'element marketplace landing page'},
+              {src: 'assets/projectpic/ElementMarketPlaceBuy.png', alt: 'element marketplace buy page'},
+              {src: 'assets/projectpic/ElementMarketPlaceChat.png', alt: 'element marketplace chat page'}
+            ],
   },
   {
     category: 'Software & Data',
@@ -147,8 +155,8 @@ export const projects = [
     featured: true,
     href: 'https://devpost.com/software/possible-future-evolution-of-stars',
     linkLabel: 'Devpost',
-    image: 'assets/projectpic/starfate.png',
-    imageAlt: 'starfate image',
+    images: [ {src: 'assets/projectpic/starfate.png', alt: 'star fate home page'}
+            ],
   },
   {
     category: 'Game Development',
@@ -159,8 +167,9 @@ export const projects = [
     featured: false,
     href: 'https://github.com/mangunea/SnakeGame',
     linkLabel: 'GitHub',
-    image: '',
-    imageAlt: '',
+    images: [ {src: 'assets/projectpic/', alt: ''},
+              {src: 'assets/projectpic/', alt: ''}
+            ],
   },
   {
     category: 'Game Development',
@@ -170,8 +179,9 @@ export const projects = [
     featured: false,
     href: 'https://github.com/mangunea/kitty-game-project',
     linkLabel: 'GitHub',
-    image: '',
-    imageAlt: '',
+    images: [ {src: 'assets/projectpic/', alt: ''},
+              {src: 'assets/projectpic/', alt: ''}
+            ],
   },
   {
     category: 'Hardware',
@@ -182,8 +192,8 @@ export const projects = [
     featured: true,
     href: 'https://drive.google.com/file/d/1Igr4CP2OL3Qj7gEap3q-V6C4B05eUJc2/view?usp=sharing',
     linkLabel: 'GoogleDrive',
-    image: 'assets/projectpic/trashcan.png',
-    imageAlt: 'distance sensing trashcan',
+    images: [ {src: 'assets/projectpic/trashcan.png', alt: 'smart trash can'}
+            ],
   },
 ]
 

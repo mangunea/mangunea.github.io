@@ -587,6 +587,7 @@ button {
 }
 
 .win__body {
+  position: relative;
   display: grid;
   place-items: center;
   aspect-ratio: 16 / 9;
@@ -608,6 +609,55 @@ button {
   height: 3.25rem;
   color: var(--sky);
   stroke-width: 1.6;
+}
+
+.win__nav {
+  position: absolute;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 1.5px solid var(--navy);
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--navy);
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.win__nav svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.win__nav--prev {
+  left: 0.6rem;
+}
+
+.win__nav--prev svg {
+  transform: rotate(180deg);
+}
+
+.win__nav--next {
+  right: 0.6rem;
+}
+
+.win__nav:hover {
+  background: var(--note);
+}
+
+.win__count {
+  position: absolute;
+  right: 0.6rem;
+  bottom: 0.5rem;
+  padding: 0.05rem 0.6rem;
+  border-radius: 999px;
+  background: var(--navy);
+  color: var(--white);
+  font-family: var(--mono);
+  font-size: 0.72rem;
 }
 
 /* ------------------------------------------------------------------

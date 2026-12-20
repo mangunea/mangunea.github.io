@@ -98,7 +98,7 @@ const featured = projects.filter((project) => project.featured)
                 <span className="fcard__tab">{project.category}</span>
                 <div className="fcard__back">
                   <div className="fcard__paper">
-                    <Window image={project.image} alt="" category={project.category} />
+                    <Window images={project.images} category={project.category} preview />
                   </div>
                   <div className="fcard__front">
                     <span className="fcard__title">{project.title}</span>

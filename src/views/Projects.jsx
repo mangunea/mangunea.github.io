@@ -28,7 +28,7 @@ export default function Projects() {
         <ul className="proj-grid">
           {shown.map((project) => (
             <li key={project.title} className="proj">
-              <Window image={project.image} alt={project.imageAlt} category={project.category} />
+              <Window images={project.images} category={project.category} />
               <div className="proj__body">
                 <p className="proj__category">{project.category}</p>
                 <h2 className="proj__title">{project.title}</h2>
