@@ -75,8 +75,7 @@ export const projects = [
     featured: true,
     href: '',
     linkLabel: 'GitHub',
-    images: [ {src: 'assets/projectpic/', alt: ''},
-              {src: 'assets/projectpic/', alt: ''}
+    images: [
             ],
   },
   {
@@ -88,8 +87,7 @@ export const projects = [
     featured: false,
     href: '',
     linkLabel: 'GitHub',
-    images: [ {src: 'assets/projectpic/', alt: ''},
-              {src: 'assets/projectpic/', alt: ''}
+    images: [
             ],
   },
   {
@@ -101,8 +99,7 @@ export const projects = [
     featured: true,
     href: '',
     linkLabel: 'GitHub',
-    images: [ {src: 'assets/projectpic/', alt: ''},
-              {src: 'assets/projectpic/', alt: ''}
+    images: [
             ],
   },
   {
@@ -114,8 +111,7 @@ export const projects = [
     featured: false,
     href: '',
     linkLabel: 'GitHub',
-    images: [ {src: 'assets/projectpic/', alt: ''},
-              {src: 'assets/projectpic/', alt: ''}
+    images: [ 
             ],
   },
   {
@@ -127,8 +123,7 @@ export const projects = [
     featured: false,
     href: '',
     linkLabel: 'GitHub',
-    images: [ {src: 'assets/projectpic/', alt: ''},
-              {src: 'assets/projectpic/', alt: ''}
+    images: [
             ],
   },
   {
@@ -167,8 +162,7 @@ export const projects = [
     featured: false,
     href: 'https://github.com/mangunea/SnakeGame',
     linkLabel: 'GitHub',
-    images: [ {src: 'assets/projectpic/', alt: ''},
-              {src: 'assets/projectpic/', alt: ''}
+    images: [ 
             ],
   },
   {
@@ -179,8 +173,7 @@ export const projects = [
     featured: false,
     href: 'https://github.com/mangunea/kitty-game-project',
     linkLabel: 'GitHub',
-    images: [ {src: 'assets/projectpic/', alt: ''},
-              {src: 'assets/projectpic/', alt: ''}
+    images: [   
             ],
   },
   {

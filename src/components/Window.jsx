@@ -6,10 +6,12 @@ const ICONS = { 'Game Development': GamepadIcon }
 
 export default function Window({ images = [], category, preview = false }) {
   const [index, setIndex] = useState(0)
+  const [failed, setFailed] = useState({})
   const Icon = ICONS[category] || CodeIcon
   const shown = preview ? images.slice(0, 1) : images
   const count = shown.length
   const current = shown[index]
+  const showImage = current && !failed[current.src]
 
   function go(step) {
     setIndex((index + step + count) % count)
@@ -29,6 +31,7 @@ export default function Window({ images = [], category, preview = false }) {
             src={asset(current.src)}
             alt={preview ? '' : current.alt || ''}
             loading="lazy"
+            onError={() => setFailed((previous) => ({ ...previous, [current.src]: true }))}
           />
         ) : (
           <Icon className="win__icon" />

@@ -591,6 +591,7 @@ button {
   display: grid;
   place-items: center;
   aspect-ratio: 16 / 9;
+  overflow: hidden;
   background-color: #f1f7fd;
   background-image:
     linear-gradient(var(--grid) 1px, transparent 1px),
