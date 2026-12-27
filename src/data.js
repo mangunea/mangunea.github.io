@@ -162,7 +162,7 @@ export const projects = [
     featured: false,
     href: 'https://github.com/mangunea/SnakeGame',
     linkLabel: 'GitHub',
-    images: [ 
+    images: [ {src: 'assets/projectpic/snakegame.png', alt: 'snake game home page'}
             ],
   },
   {
