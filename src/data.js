@@ -168,12 +168,12 @@ export const projects = [
   {
     category: 'Game Development',
     title: 'Cat Game',
-    description: 'A 2D cat game made in Godot with C#, where I learned a new engine to deliver a working game.',
+    description: 'A 2D cat game made in Godot with C#, where I learned a new engine to deliver a working game. Drew the sprites myself.',
     stack: ['Godot', 'C#', 'Krita'],
     featured: false,
     href: 'https://github.com/mangunea/kitty-game-project',
     linkLabel: 'GitHub',
-    images: [   
+    images: [ {src: 'assets/projectpic/kittygame.png', alt: 'Landing page of cat game'}
             ],
   },
   {
